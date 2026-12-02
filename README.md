@@ -35,11 +35,17 @@ In particular, the artifact provides:
 
 ## 🏆 Artifact Evaluation
 
-This artifact is submitted for evaluation under the following criteria:
+This artifact has been awarded the following badges:
 
 * **Artifacts Available**
 * **Artifacts Functional**
 * **Results Reproduced**
+
+<p align="left">
+  <img src="assets/avail.png" alt="Artifacts Available" height="80" />
+  <img src="assets/funct.jpeg" alt="Artifacts Evaluated - Functional" height="80" />
+  <img src="assets/reprod.jpeg" alt="Artifacts Evaluated - Reusable/Reproduced" height="80" />
+</p>
 
 > **For artifact evaluators:** The recommended evaluation path is described in [Getting Started](#-getting-started).
 
